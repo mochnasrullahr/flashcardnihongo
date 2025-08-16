@@ -1,0 +1,646 @@
+[
+  {
+    "kanji": "新しい",
+    "hiragana": "あたらしい",
+    "romaji": "atarashii",
+    "definition": "new",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "古い",
+    "hiragana": "ふるい",
+    "romaji": "furui",
+    "definition": "old (for things)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "良い",
+    "hiragana": "いい / よい",
+    "romaji": "ii / yoi",
+    "definition": "good",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "悪い",
+    "hiragana": "わるい",
+    "romaji": "warui",
+    "definition": "bad",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "暑い",
+    "hiragana": "あつい",
+    "romaji": "atsui",
+    "definition": "hot (weather)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "寒い",
+    "hiragana": "さむい",
+    "romaji": "samui",
+    "definition": "cold (weather)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "熱い",
+    "hiragana": "あつい",
+    "romaji": "atsui",
+    "definition": "hot (to touch)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "冷たい",
+    "hiragana": "つめたい",
+    "romaji": "tsumetai",
+    "definition": "cold (to touch)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "大きい",
+    "hiragana": "おおきい",
+    "romaji": "ookii",
+    "definition": "big",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "小さい",
+    "hiragana": "ちいさい",
+    "romaji": "chiisai",
+    "definition": "small",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "忙しい",
+    "hiragana": "いそがしい",
+    "romaji": "isogashii",
+    "definition": "busy",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "楽しい",
+    "hiragana": "たのしい",
+    "romaji": "tanoshii",
+    "definition": "fun",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "難しい",
+    "hiragana": "むずかしい",
+    "romaji": "muzukashii",
+    "definition": "difficult",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "易しい",
+    "hiragana": "やさしい",
+    "romaji": "yasashii",
+    "definition": "easy / kind",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "美味しい",
+    "hiragana": "おいしい",
+    "romaji": "oishii",
+    "definition": "delicious",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "まずい",
+    "hiragana": "まずい",
+    "romaji": "mazui",
+    "definition": "disgusting",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "高い",
+    "hiragana": "たかい",
+    "romaji": "takai",
+    "definition": "high / expensive",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "安い",
+    "hiragana": "やすい",
+    "romaji": "yasui",
+    "definition": "cheap",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "速い",
+    "hiragana": "はやい",
+    "romaji": "hayai",
+    "definition": "fast",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "早い",
+    "hiragana": "はやい",
+    "romaji": "hayai",
+    "definition": "early",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "遅い",
+    "hiragana": "おそい",
+    "romaji": "osoi",
+    "definition": "slow / late",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "長い",
+    "hiragana": "ながい",
+    "romaji": "nagai",
+    "definition": "long",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "短い",
+    "hiragana": "みじかい",
+    "romaji": "mijikai",
+    "definition": "short",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "白い",
+    "hiragana": "しろい",
+    "romaji": "shiroi",
+    "definition": "white",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "黒い",
+    "hiragana": "くろい",
+    "romaji": "kuroi",
+    "definition": "black",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "赤い",
+    "hiragana": "あかい",
+    "romaji": "akai",
+    "definition": "red",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "青い",
+    "hiragana": "あおい",
+    "romaji": "aoi",
+    "definition": "blue",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "黄色い",
+    "hiragana": "きいろい",
+    "romaji": "kiiroi",
+    "definition": "yellow",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "広い",
+    "hiragana": "ひろい",
+    "romaji": "hiroi",
+    "definition": "spacious",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "眠い",
+    "hiragana": "ねむい",
+    "romaji": "nemui",
+    "definition": "sleepy",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "危ない",
+    "hiragana": "あぶない",
+    "romaji": "abunai",
+    "definition": "dangerous",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "うるさい",
+    "hiragana": "うるさい",
+    "romaji": "urusai",
+    "definition": "loud / noisy",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "近い",
+    "hiragana": "ちかい",
+    "romaji": "chikai",
+    "definition": "near / close",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "つまらない",
+    "hiragana": "つまらない",
+    "romaji": "tsumaranai",
+    "definition": "boring",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "怖い",
+    "hiragana": "こわい",
+    "romaji": "kowai",
+    "definition": "scary",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "暗い",
+    "hiragana": "くらい",
+    "romaji": "kurai",
+    "definition": "dark",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "涼しい",
+    "hiragana": "すずしい",
+    "romaji": "suzushii",
+    "definition": "cool (weather)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "冷たい",
+    "hiragana": "つめたい",
+    "romaji": "tsumetai",
+    "definition": "cold (to touch)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "重い",
+    "hiragana": "おもい",
+    "romaji": "omoi",
+    "definition": "heavy",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "眠い",
+    "hiragana": "ねむい",
+    "romaji": "nemui",
+    "definition": "sleepy",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "うるさい",
+    "hiragana": "うるさい",
+    "romaji": "urusai",
+    "definition": "noisy",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "古い",
+    "hiragana": "ふるい",
+    "romaji": "furui",
+    "definition": "old (thing)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "遅い",
+    "hiragana": "おそい",
+    "romaji": "osoi",
+    "definition": "slow / late",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "速い",
+    "hiragana": "はやい",
+    "romaji": "hayai",
+    "definition": "fast / early",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "熱い",
+    "hiragana": "あつい",
+    "romaji": "atsui",
+    "definition": "hot (weather/to touch)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "温かい",
+    "hiragana": "あたたかい",
+    "romaji": "atatakai",
+    "definition": "warm (weather)",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "苦い",
+    "hiragana": "にがい",
+    "romaji": "nigai",
+    "definition": "bitter",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "辛い",
+    "hiragana": "からい",
+    "romaji": "karai",
+    "definition": "spicy",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "嬉しい",
+    "hiragana": "うれしい",
+    "romaji": "ureshii",
+    "definition": "happy",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "明るい",
+    "hiragana": "あかるい",
+    "romaji": "akarui",
+    "definition": "bright / cheerful",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "新鮮",
+    "hiragana": "しんせん",
+    "romaji": "shinsen",
+    "definition": "fresh",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "細い",
+    "hiragana": "ほそい",
+    "romaji": "hosoi",
+    "definition": "thin",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "太い",
+    "hiragana": "ふとい",
+    "romaji": "futoi",
+    "definition": "thick",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "ぬるい",
+    "hiragana": "ぬるい",
+    "romaji": "nurui",
+    "definition": "lukewarm",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "若い",
+    "hiragana": "わかい",
+    "romaji": "wakai",
+    "definition": "young",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "難しい",
+    "hiragana": "むずかしい",
+    "romaji": "muzukashii",
+    "definition": "difficult",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "強い",
+    "hiragana": "つよい",
+    "romaji": "tsuyoi",
+    "definition": "strong",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "弱い",
+    "hiragana": "よわい",
+    "romaji": "yowai",
+    "definition": "weak",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "酸っぱい",
+    "hiragana": "すっぱい",
+    "romaji": "suppai",
+    "definition": "sour",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "硬い",
+    "hiragana": "かたい",
+    "romaji": "katai",
+    "definition": "hard / tough",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "緩い",
+    "hiragana": "ゆるい",
+    "romaji": "yurui",
+    "definition": "loose",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "汚い",
+    "hiragana": "きたない",
+    "romaji": "kitanai",
+    "definition": "dirty",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "多い",
+    "hiragana": "おおい",
+    "romaji": "ooi",
+    "definition": "many / a lot",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "少ない",
+    "hiragana": "すくない",
+    "romaji": "sukunai",
+    "definition": "few / not much",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "安い",
+    "hiragana": "やすい",
+    "romaji": "yasui",
+    "definition": "cheap",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "低い",
+    "hiragana": "ひくい",
+    "romaji": "hikui",
+    "definition": "low",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "ひどい",
+    "hiragana": "ひどい",
+    "romaji": "hidoi",
+    "definition": "terrible",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "悲しい",
+    "hiragana": "かなしい",
+    "romaji": "kanashii",
+    "definition": "sad",
+    "part_of_speech": "i-adjective"
+  },
+  {
+    "kanji": "元気な",
+    "hiragana": "げんきな",
+    "romaji": "genki na",
+    "definition": "energetic / healthy",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "好きな",
+    "hiragana": "すきな",
+    "romaji": "suki na",
+    "definition": "favorite / to like",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "嫌いな",
+    "hiragana": "きらいな",
+    "romaji": "kirai na",
+    "definition": "hated / to dislike",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "綺麗な",
+    "hiragana": "きれいな",
+    "romaji": "kirei na",
+    "definition": "pretty / clean",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "静かな",
+    "hiragana": "しずかな",
+    "romaji": "shizuka na",
+    "definition": "quiet",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "賑やかな",
+    "hiragana": "にぎやかな",
+    "romaji": "nigiyaka na",
+    "definition": "lively / bustling",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "暇な",
+    "hiragana": "ひまな",
+    "romaji": "hima na",
+    "definition": "free (not busy)",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "色々な",
+    "hiragana": "いろいろな",
+    "romaji": "iroiro na",
+    "definition": "various",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "不便な",
+    "hiragana": "ふべんな",
+    "romaji": "fuben na",
+    "definition": "inconvenient",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "大変な",
+    "hiragana": "たいへんな",
+    "romaji": "taihen na",
+    "definition": "tough / terrible",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "上手な",
+    "hiragana": "じょうずな",
+    "romaji": "jouzu na",
+    "definition": "good at",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "下手な",
+    "hiragana": "へたな",
+    "romaji": "heta na",
+    "definition": "bad at",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "好きな",
+    "hiragana": "すきな",
+    "romaji": "sukina",
+    "definition": "favorite",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "人気な",
+    "hiragana": "にんきな",
+    "romaji": "ninkina",
+    "definition": "popular",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "不便な",
+    "hiragana": "ふべんな",
+    "romaji": "fubenna",
+    "definition": "inconvenient",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "親切な",
+    "hiragana": "しんせつな",
+    "romaji": "shinsetsu na",
+    "definition": "kind / nice",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "真面目な",
+    "hiragana": "まじめな",
+    "romaji": "majime na",
+    "definition": "serious / hard-working",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "きれいな",
+    "hiragana": "きれいな",
+    "romaji": "kireina",
+    "definition": "clean / pretty",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "立派な",
+    "hiragana": "りっぱな",
+    "romaji": "rippana",
+    "definition": "splendid / magnificent",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "快適な",
+    "hiragana": "かいてきな",
+    "romaji": "kaiteki na",
+    "definition": "comfortable",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "おしゃれな",
+    "hiragana": "おしゃれな",
+    "romaji": "oshare na",
+    "definition": "stylish",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "有名な",
+    "hiragana": "ゆうめいな",
+    "romaji": "yuumei na",
+    "definition": "famous",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "最高の",
+    "hiragana": "さいこうの",
+    "romaji": "saikou no",
+    "definition": "awesome / the best",
+    "part_of_speech": "na-adjective"
+  },
+  {
+    "kanji": "簡単な",
+    "hiragana": "かんたんな",
+    "romaji": "kantan na",
+    "definition": "easy",
+    "part_of_speech": "na-adjective"
+  }
+]

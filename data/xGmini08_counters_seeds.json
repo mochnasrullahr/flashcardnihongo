@@ -1,0 +1,296 @@
+[
+  {
+    "kanji": "一つ",
+    "hiragana": "ひとつ",
+    "romaji": "hitotsu",
+    "definition": "one (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "二つ",
+    "hiragana": "ふたつ",
+    "romaji": "futatsu",
+    "definition": "two (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "三つ",
+    "hiragana": "みっつ",
+    "romaji": "mittsu",
+    "definition": "three (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "四つ",
+    "hiragana": "よっつ",
+    "romaji": "yottsu",
+    "definition": "four (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "五つ",
+    "hiragana": "いつつ",
+    "romaji": "itsutsu",
+    "definition": "five (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "六つ",
+    "hiragana": "むっつ",
+    "romaji": "muttsu",
+    "definition": "six (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "七つ",
+    "hiragana": "ななつ",
+    "romaji": "nanatsu",
+    "definition": "seven (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "八つ",
+    "hiragana": "やっつ",
+    "romaji": "yattsu",
+    "definition": "eight (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "九つ",
+    "hiragana": "ここのつ",
+    "romaji": "kokonotsu",
+    "definition": "nine (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "十",
+    "hiragana": "とお",
+    "romaji": "too",
+    "definition": "ten (general)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "一人",
+    "hiragana": "ひとり",
+    "romaji": "hitori",
+    "definition": "one person",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "二人",
+    "hiragana": "ふたり",
+    "romaji": "futari",
+    "definition": "two people",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "三人",
+    "hiragana": "さんにん",
+    "romaji": "sannin",
+    "definition": "three people",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "何人",
+    "hiragana": "なんにん",
+    "romaji": "nannin",
+    "definition": "how many people",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "～歳",
+    "hiragana": "～さい",
+    "romaji": "~sai",
+    "definition": "counter for age",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "一歳",
+    "hiragana": "いっさい",
+    "romaji": "issai",
+    "definition": "one year old",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "八歳",
+    "hiragana": "はっさい",
+    "romaji": "hassai",
+    "definition": "eight years old",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "十歳",
+    "hiragana": "じゅっさい",
+    "romaji": "jussai",
+    "definition": "ten years old",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "二十歳",
+    "hiragana": "はたち",
+    "romaji": "hatachi",
+    "definition": "twenty years old",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "一分",
+    "hiragana": "いっぷん",
+    "romaji": "ippun",
+    "definition": "one minute",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "三分",
+    "hiragana": "さんぷん",
+    "romaji": "sanpun",
+    "definition": "three minutes",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "六分",
+    "hiragana": "ろっぷん",
+    "romaji": "roppun",
+    "definition": "six minutes",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "二日",
+    "hiragana": "ふつかかん",
+    "romaji": "futsukakan",
+    "definition": "for two days",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "三日",
+    "hiragana": "みっかかん",
+    "romaji": "mikkakan",
+    "definition": "for three days",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "一週間",
+    "hiragana": "いっしゅうかん",
+    "romaji": "isshuukan",
+    "definition": "for one week",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "～個",
+    "hiragana": "～こ",
+    "romaji": "~ko",
+    "definition": "counter for small objects",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "一つ",
+    "hiragana": "いっこ",
+    "romaji": "ikko",
+    "definition": "one (small objects)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "二つ",
+    "hiragana": "にこ",
+    "romaji": "niko",
+    "definition": "two (small objects)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "三つ",
+    "hiragana": "さんこ",
+    "romaji": "sanko",
+    "definition": "three (small objects)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "四つ",
+    "hiragana": "よんこ",
+    "romaji": "yonko",
+    "definition": "four (small objects)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "～匹",
+    "hiragana": "～ひき",
+    "romaji": "~hiki",
+    "definition": "counter for small animals",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "一匹",
+    "hiragana": "いっぴき",
+    "romaji": "ippiki",
+    "definition": "one (small animal)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "二匹",
+    "hiragana": "にひき",
+    "romaji": "nihiki",
+    "definition": "two (small animals)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "三匹",
+    "hiragana": "さんびき",
+    "romaji": "sanbiki",
+    "definition": "three (small animals)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "～枚",
+    "hiragana": "～まい",
+    "romaji": "~mai",
+    "definition": "counter for thin/flat objects",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "一枚",
+    "hiragana": "いちまい",
+    "romaji": "ichimai",
+    "definition": "one (flat object)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "百分",
+    "hiragana": "ひゃくまい",
+    "romaji": "hyakumai",
+    "definition": "one hundred (flat objects)",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "一階",
+    "hiragana": "いっかい",
+    "romaji": "ikkai",
+    "definition": "first floor",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "二階",
+    "hiragana": "にかい",
+    "romaji": "nikai",
+    "definition": "second floor",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "三階",
+    "hiragana": "さんがい",
+    "romaji": "sangai",
+    "definition": "third floor",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "六階",
+    "hiragana": "ろっかい",
+    "romaji": "rokkai",
+    "definition": "sixth floor",
+    "part_of_speech": "counter"
+  },
+  {
+    "kanji": "十階",
+    "hiragana": "じゅっかい",
+    "romaji": "jukai",
+    "definition": "tenth floor",
+    "part_of_speech": "counter"
+  }
+]

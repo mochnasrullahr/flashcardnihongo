@@ -1,0 +1,93 @@
+[
+  {
+    "kanji": "一",
+    "hiragana": "いち",
+    "romaji": "ichi",
+    "definition": "one",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "二",
+    "hiragana": "に",
+    "romaji": "ni",
+    "definition": "two",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "三",
+    "hiragana": "さん",
+    "romaji": "san",
+    "definition": "three",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "四",
+    "hiragana": "し / よん",
+    "romaji": "shi / yon",
+    "definition": "four",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "五",
+    "hiragana": "ご",
+    "romaji": "go",
+    "definition": "five",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "六",
+    "hiragana": "ろく",
+    "romaji": "roku",
+    "definition": "six",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "七",
+    "hiragana": "しち / なな",
+    "romaji": "shichi / nana",
+    "definition": "seven",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "八",
+    "hiragana": "はち",
+    "romaji": "hachi",
+    "definition": "eight",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "九",
+    "hiragana": "く / きゅう",
+    "romaji": "ku / kyuu",
+    "definition": "nine",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "十",
+    "hiragana": "じゅう",
+    "romaji": "juu",
+    "definition": "ten",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "百",
+    "hiragana": "ひゃく",
+    "romaji": "hyaku",
+    "definition": "hundred",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "千",
+    "hiragana": "せん",
+    "romaji": "sen",
+    "definition": "thousand",
+    "part_of_speech": "number"
+  },
+  {
+    "kanji": "万",
+    "hiragana": "まん",
+    "romaji": "man",
+    "definition": "ten thousand",
+    "part_of_speech": "number"
+  }
+]

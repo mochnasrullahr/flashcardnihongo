@@ -1,0 +1,324 @@
+[
+  {
+    "kanji": "いつも",
+    "hiragana": "いつも",
+    "romaji": "itsumo",
+    "definition": "always",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "毎日",
+    "hiragana": "まいにち",
+    "romaji": "mainichi",
+    "definition": "every day",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "よく",
+    "hiragana": "よく",
+    "romaji": "yoku",
+    "definition": "often",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "時々",
+    "hiragana": "ときどき",
+    "romaji": "tokidoki",
+    "definition": "sometimes",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "たまに",
+    "hiragana": "たまに",
+    "romaji": "tamani",
+    "definition": "occasionally / once in a while",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "ほとんど",
+    "hiragana": "ほとんど",
+    "romaji": "hotondo",
+    "definition": "almost",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "あまり",
+    "hiragana": "あまり",
+    "romaji": "amari",
+    "definition": "not very (used with negative)",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "全然",
+    "hiragana": "ぜんぜん",
+    "romaji": "zenzen",
+    "definition": "not at all (used with negative)",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "とても",
+    "hiragana": "とても",
+    "romaji": "totemo",
+    "definition": "very",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "一番",
+    "hiragana": "いちばん",
+    "romaji": "ichiban",
+    "definition": "most / best",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "もっとも",
+    "hiragana": "もっとも",
+    "romaji": "mottomo",
+    "definition": "most",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "たくさん",
+    "hiragana": "たくさん",
+    "romaji": "takusan",
+    "definition": "a lot / many",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "少し",
+    "hiragana": "すこし",
+    "romaji": "sukoshi",
+    "definition": "a little",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "もっと",
+    "hiragana": "もっと",
+    "romaji": "motto",
+    "definition": "more",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "ちょっと",
+    "hiragana": "ちょっと",
+    "romaji": "chotto",
+    "definition": "a little / for a moment",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "すぐ",
+    "hiragana": "すぐ",
+    "romaji": "sugu",
+    "definition": "immediately / right away",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "もうすぐ",
+    "hiragana": "もうすぐ",
+    "romaji": "mousugu",
+    "definition": "soon",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "もう",
+    "hiragana": "もう",
+    "romaji": "mou",
+    "definition": "already / anymore",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "まだ",
+    "hiragana": "まだ",
+    "romaji": "mada",
+    "definition": "still / not yet",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "後で",
+    "hiragana": "あとで",
+    "romaji": "ato de",
+    "definition": "later",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "そして",
+    "hiragana": "そして",
+    "romaji": "soshite",
+    "definition": "and then",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "まず",
+    "hiragana": "まず",
+    "romaji": "mazu",
+    "definition": "first of all",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "次に",
+    "hiragana": "つぎに",
+    "romaji": "tsugi ni",
+    "definition": "next",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "最後に",
+    "hiragana": "さいごに",
+    "romaji": "saigo ni",
+    "definition": "finally",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "また",
+    "hiragana": "また",
+    "romaji": "mata",
+    "definition": "again",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "最近",
+    "hiragana": "さいきん",
+    "romaji": "saikin",
+    "definition": "recently",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "ゆっくり",
+    "hiragana": "ゆっくり",
+    "romaji": "yukkuri",
+    "definition": "slowly / leisurely",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "ちゃんと",
+    "hiragana": "ちゃんと",
+    "romaji": "chanto",
+    "definition": "properly / for sure",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "一緒に",
+    "hiragana": "いっしょに",
+    "romaji": "issho ni",
+    "definition": "together",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "きっと",
+    "hiragana": "きっと",
+    "romaji": "kitto",
+    "definition": "surely / for sure",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "絶対に",
+    "hiragana": "ぜったいに",
+    "romaji": "zettai ni",
+    "definition": "definitely",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "確かに",
+    "hiragana": "たしかに",
+    "romaji": "tashika ni",
+    "definition": "certainly / surely",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "多分",
+    "hiragana": "たぶん",
+    "romaji": "tabun",
+    "definition": "maybe / probably",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "本当に",
+    "hiragana": "ほんとうに",
+    "romaji": "hontou ni",
+    "definition": "really / truly",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "たまたま",
+    "hiragana": "たまたま",
+    "romaji": "tamatama",
+    "definition": "by chance",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "ぜひ",
+    "hiragana": "ぜひ",
+    "romaji": "zehi",
+    "definition": "definitely (with a strong wish)",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "色々な",
+    "hiragana": "いろいろな",
+    "romaji": "iroiro na",
+    "definition": "various / all sorts of",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "まっすぐ",
+    "hiragana": "まっすぐ",
+    "romaji": "massugu",
+    "definition": "straight",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "どうして",
+    "hiragana": "どうして",
+    "romaji": "doushite",
+    "definition": "why",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "どうやって",
+    "hiragana": "どうやって",
+    "romaji": "douyatte",
+    "definition": "how to",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "ここ",
+    "hiragana": "ここ",
+    "romaji": "koko",
+    "definition": "here",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "そこ",
+    "hiragana": "そこ",
+    "romaji": "soko",
+    "definition": "there (near the listener)",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "あそこ",
+    "hiragana": "あそこ",
+    "romaji": "asoko",
+    "definition": "over there (away from both)",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "どこ",
+    "hiragana": "どこ",
+    "romaji": "doko",
+    "definition": "where",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "遠く",
+    "hiragana": "とおく",
+    "romaji": "tooku",
+    "definition": "far away",
+    "part_of_speech": "adverb"
+  },
+  {
+    "kanji": "近く",
+    "hiragana": "ちかく",
+    "romaji": "chikaku",
+    "definition": "nearby",
+    "part_of_speech": "adverb"
+  }
+]

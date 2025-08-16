@@ -1,0 +1,275 @@
+[
+  {
+    "kanji": "時間",
+    "hiragana": "じかん",
+    "romaji": "jikan",
+    "definition": "time / hour",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "週",
+    "hiragana": "しゅう",
+    "romaji": "shuu",
+    "definition": "week",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "分",
+    "hiragana": "ふん / ぷん",
+    "romaji": "fun / pun",
+    "definition": "minute",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "秒",
+    "hiragana": "びょう",
+    "romaji": "byou",
+    "definition": "second",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "月",
+    "hiragana": "げつ / がつ",
+    "romaji": "getsu / gatsu",
+    "definition": "month",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "年",
+    "hiragana": "ねん / とし",
+    "romaji": "nen / toshi",
+    "definition": "year",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "週末",
+    "hiragana": "しゅうまつ",
+    "romaji": "shumatsu",
+    "definition": "weekend",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "平日",
+    "hiragana": "へいじつ",
+    "romaji": "heijitsu",
+    "definition": "weekdays",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "朝",
+    "hiragana": "あさ",
+    "romaji": "asa",
+    "definition": "morning",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "昼",
+    "hiragana": "ひる",
+    "romaji": "hiru",
+    "definition": "afternoon",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "晩",
+    "hiragana": "ばん",
+    "romaji": "ban",
+    "definition": "evening",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "夜",
+    "hiragana": "よる",
+    "romaji": "yoru",
+    "definition": "night",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "午前",
+    "hiragana": "ごぜん",
+    "romaji": "gozen",
+    "definition": "AM",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "午後",
+    "hiragana": "ごご",
+    "romaji": "gogo",
+    "definition": "PM",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "今",
+    "hiragana": "いま",
+    "romaji": "ima",
+    "definition": "now",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "今朝",
+    "hiragana": "けさ",
+    "romaji": "kesa",
+    "definition": "this morning",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "昼間",
+    "hiragana": "ひるま",
+    "romaji": "hiruma",
+    "definition": "daytime",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "昨夜",
+    "hiragana": "ゆうべ",
+    "romaji": "yuube",
+    "definition": "last night",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "今夜",
+    "hiragana": "こんや",
+    "romaji": "konya",
+    "definition": "tonight",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "今日",
+    "hiragana": "きょう",
+    "romaji": "kyo",
+    "definition": "today",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "昨日",
+    "hiragana": "きのう",
+    "romaji": "kino",
+    "definition": "yesterday",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "一昨日",
+    "hiragana": "おととい",
+    "romaji": "ototoi",
+    "definition": "the day before yesterday",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "明日",
+    "hiragana": "あした",
+    "romaji": "ashita",
+    "definition": "tomorrow",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "今年",
+    "hiragana": "ことし",
+    "romaji": "kotoshi",
+    "definition": "this year",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "去年",
+    "hiragana": "きょねん",
+    "romaji": "kyonen",
+    "definition": "last year",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "一昨年",
+    "hiragana": "おととし",
+    "romaji": "ototoshi",
+    "definition": "the year before last",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "来年",
+    "hiragana": "らいねん",
+    "romaji": "rainen",
+    "definition": "next year",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "再来年",
+    "hiragana": "さらいねん",
+    "romaji": "sarai nen",
+    "definition": "the year after next",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "今月",
+    "hiragana": "こんげつ",
+    "romaji": "kongetsu",
+    "definition": "this month",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "先月",
+    "hiragana": "せんげつ",
+    "romaji": "sengetsu",
+    "definition": "last month",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "来月",
+    "hiragana": "らいげつ",
+    "romaji": "raigetsu",
+    "definition": "next month",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "先週",
+    "hiragana": "せんしゅう",
+    "romaji": "senshu",
+    "definition": "last week",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "来週",
+    "hiragana": "らいしゅう",
+    "romaji": "raishu",
+    "definition": "next week",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "再来週",
+    "hiragana": "さらいしゅう",
+    "romaji": "sarai shu",
+    "definition": "the week after next",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "初め",
+    "hiragana": "はじめ",
+    "romaji": "hajime",
+    "definition": "for the first time",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "今度",
+    "hiragana": "こんど",
+    "romaji": "kondo",
+    "definition": "next time",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "この前",
+    "hiragana": "このまえ",
+    "romaji": "konomai",
+    "definition": "the other day / last time",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "昔",
+    "hiragana": "むかし",
+    "romaji": "mukashi",
+    "definition": "in the past",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "将来",
+    "hiragana": "しょうらい",
+    "romaji": "shourai",
+    "definition": "future",
+    "part_of_speech": "noun"
+  }
+]

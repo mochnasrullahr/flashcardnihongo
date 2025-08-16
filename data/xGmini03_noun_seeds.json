@@ -1,0 +1,1416 @@
+[
+  {
+    "kanji": "朝ごはん",
+    "hiragana": "あさごはん",
+    "romaji": "asa gohan",
+    "definition": "breakfast",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "昼ごはん",
+    "hiragana": "ひるごはん",
+    "romaji": "hiru gohan",
+    "definition": "lunch",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "晩ごはん",
+    "hiragana": "ばんごはん",
+    "romaji": "ban gohan",
+    "definition": "dinner",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "夕飯",
+    "hiragana": "ゆうはん",
+    "romaji": "yuhan",
+    "definition": "dinner",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "料理",
+    "hiragana": "りょうり",
+    "romaji": "riori",
+    "definition": "food / cooking",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "野菜",
+    "hiragana": "やさい",
+    "romaji": "yasai",
+    "definition": "vegetable",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "卵",
+    "hiragana": "たまご",
+    "romaji": "tamago",
+    "definition": "egg",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "醤油",
+    "hiragana": "しょうゆ",
+    "romaji": "shoyu",
+    "definition": "soy sauce",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "魚",
+    "hiragana": "さかな",
+    "romaji": "sakana",
+    "definition": "fish",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "塩",
+    "hiragana": "しお",
+    "romaji": "shio",
+    "definition": "salt",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "コショウ",
+    "hiragana": "コショウ",
+    "romaji": "kosho",
+    "definition": "pepper",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "牛肉",
+    "hiragana": "ぎゅうにく",
+    "romaji": "gyuniku",
+    "definition": "beef",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "氷",
+    "hiragana": "こおり",
+    "romaji": "kori",
+    "definition": "ice",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "牛乳",
+    "hiragana": "ぎゅうにゅう",
+    "romaji": "gyunyu",
+    "definition": "milk",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "味",
+    "hiragana": "あじ",
+    "romaji": "aji",
+    "definition": "flavor",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "お粥",
+    "hiragana": "おかゆ",
+    "romaji": "okayu",
+    "definition": "rice porridge",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "人参",
+    "hiragana": "にんじん",
+    "romaji": "ninjin",
+    "definition": "carrot",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "揚げ物",
+    "hiragana": "あげもの",
+    "romaji": "agemono",
+    "definition": "fried food",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "ぶどう",
+    "hiragana": "ぶどう",
+    "romaji": "budou",
+    "definition": "grape",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "きゅうり",
+    "hiragana": "きゅうり",
+    "romaji": "kyuuri",
+    "definition": "cucumber",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "洋食",
+    "hiragana": "ようしょく",
+    "romaji": "yooshoku",
+    "definition": "western-style food",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "おごり",
+    "hiragana": "おごり",
+    "romaji": "ogori",
+    "definition": "treat (to pay for someone)",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "果物",
+    "hiragana": "くだもの",
+    "romaji": "kudamono",
+    "definition": "fruit",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "玉ねぎ",
+    "hiragana": "たまねぎ",
+    "romaji": "tamanegi",
+    "definition": "onion",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "ジャガイモ",
+    "hiragana": "ジャガイモ",
+    "romaji": "jagaimo",
+    "definition": "potato",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "砂糖",
+    "hiragana": "さとう",
+    "romaji": "satou",
+    "definition": "sugar",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "小麦粉",
+    "hiragana": "こむぎこ",
+    "romaji": "komugiko",
+    "definition": "flour",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "コップ",
+    "hiragana": "コップ",
+    "romaji": "koppu",
+    "definition": "glass",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "お箸",
+    "hiragana": "おはし",
+    "romaji": "ohasi",
+    "definition": "chopsticks",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "お土産",
+    "hiragana": "おみやげ",
+    "romaji": "omiyage",
+    "definition": "souvenir",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "食べ放題",
+    "hiragana": "たべほうだい",
+    "romaji": "tabehodai",
+    "definition": "all you can eat",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "水",
+    "hiragana": "みず",
+    "romaji": "mizu",
+    "definition": "water",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "家族",
+    "hiragana": "かぞく",
+    "romaji": "kazoku",
+    "definition": "family",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "ご両親",
+    "hiragana": "ごりょうしん",
+    "romaji": "goreoshin",
+    "definition": "your parents (polite)",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "両親",
+    "hiragana": "りょうしん",
+    "romaji": "ryoshin",
+    "definition": "my parents",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "夫",
+    "hiragana": "おっと",
+    "romaji": "otto",
+    "definition": "husband",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "ご主人",
+    "hiragana": "ごしゅじん",
+    "romaji": "goshujin",
+    "definition": "your husband (polite)",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "妻",
+    "hiragana": "つま",
+    "romaji": "tsuma",
+    "definition": "wife",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "奥さん",
+    "hiragana": "おくさん",
+    "romaji": "okusan",
+    "definition": "your wife (polite)",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "兄",
+    "hiragana": "あに",
+    "romaji": "ani",
+    "definition": "older brother",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "姉",
+    "hiragana": "あね",
+    "romaji": "ane",
+    "definition": "older sister",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "弟",
+    "hiragana": "おとうと",
+    "romaji": "otooto",
+    "definition": "younger brother",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "妹",
+    "hiragana": "いもうと",
+    "romaji": "imoto",
+    "definition": "younger sister",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "子供",
+    "hiragana": "こども",
+    "romaji": "kodomo",
+    "definition": "child",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "娘",
+    "hiragana": "むすめ",
+    "romaji": "musume",
+    "definition": "daughter",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "息子",
+    "hiragana": "むすこ",
+    "romaji": "musuko",
+    "definition": "son",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "お父さん",
+    "hiragana": "おとうさん",
+    "romaji": "otosan",
+    "definition": "father",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "お母さん",
+    "hiragana": "おかあさん",
+    "romaji": "okaasan",
+    "definition": "mother",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "おじいさん",
+    "hiragana": "おじいさん",
+    "romaji": "ojiisan",
+    "definition": "grandfather",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "おばあさん",
+    "hiragana": "おばあさん",
+    "romaji": "obasan",
+    "definition": "grandmother",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "おじ",
+    "hiragana": "おじ",
+    "romaji": "oji",
+    "definition": "uncle",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "おば",
+    "hiragana": "おば",
+    "romaji": "oba",
+    "definition": "aunt",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "従兄弟",
+    "hiragana": "いとこ",
+    "romaji": "itoko",
+    "definition": "cousin",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "甥",
+    "hiragana": "おい",
+    "romaji": "oi",
+    "definition": "nephew",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "姪",
+    "hiragana": "めい",
+    "romaji": "mei",
+    "definition": "niece",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "彼",
+    "hiragana": "かれ",
+    "romaji": "kare",
+    "definition": "he / boyfriend",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "彼女",
+    "hiragana": "かのじょ",
+    "romaji": "kanojo",
+    "definition": "she / girlfriend",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "彼ら",
+    "hiragana": "かれら",
+    "romaji": "karera",
+    "definition": "they",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "みんな",
+    "hiragana": "みんな",
+    "romaji": "minna",
+    "definition": "everyone",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "同僚",
+    "hiragana": "どうりょう",
+    "romaji": "doryo",
+    "definition": "coworker",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "店員",
+    "hiragana": "てんいん",
+    "romaji": "tenin",
+    "definition": "shop assistant",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "客",
+    "hiragana": "きゃく",
+    "romaji": "okyaku",
+    "definition": "guest / customer",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "俳優",
+    "hiragana": "はいゆう",
+    "romaji": "haiyu",
+    "definition": "actor",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "女優",
+    "hiragana": "じょゆう",
+    "romaji": "joyuu",
+    "definition": "actress",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "歌手",
+    "hiragana": "かしゅ",
+    "romaji": "kashu",
+    "definition": "singer",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "外国人",
+    "hiragana": "がいこくじん",
+    "romaji": "gaikokujin",
+    "definition": "foreigner",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "先生",
+    "hiragana": "せんせい",
+    "romaji": "sensei",
+    "definition": "teacher",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "学生",
+    "hiragana": "がくせい",
+    "romaji": "gakusei",
+    "definition": "student",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "高校生",
+    "hiragana": "こうこうせい",
+    "romaji": "koukousei",
+    "definition": "high school student",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "中学生",
+    "hiragana": "ちゅうがくせい",
+    "romaji": "chuugakusei",
+    "definition": "middle school student",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "小学生",
+    "hiragana": "しょうがくせい",
+    "romaji": "shougakusei",
+    "definition": "elementary school student",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "留学生",
+    "hiragana": "りゅうがくせい",
+    "romaji": "ryuugakusei",
+    "definition": "international student",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "人",
+    "hiragana": "ひと",
+    "romaji": "hito",
+    "definition": "person",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "男の人",
+    "hiragana": "おとこのひと",
+    "romaji": "otokonohito",
+    "definition": "man",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "女の人",
+    "hiragana": "おんなのひと",
+    "romaji": "onnanohito",
+    "definition": "woman",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "男の子",
+    "hiragana": "おとこのこ",
+    "romaji": "otokonoko",
+    "definition": "boy",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "女の子",
+    "hiragana": "おんなのこ",
+    "romaji": "on'nanoko",
+    "definition": "girl",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "赤ちゃん",
+    "hiragana": "あかちゃん",
+    "romaji": "akachan",
+    "definition": "baby",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "家",
+    "hiragana": "いえ",
+    "romaji": "ie",
+    "definition": "house",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "建物",
+    "hiragana": "たてもの",
+    "romaji": "tatemono",
+    "definition": "building",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "病院",
+    "hiragana": "びょういん",
+    "romaji": "byouin",
+    "definition": "hospital",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "交番",
+    "hiragana": "こうばん",
+    "romaji": "kooban",
+    "definition": "police box",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "会社",
+    "hiragana": "かいしゃ",
+    "romaji": "kaisha",
+    "definition": "company",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "図書館",
+    "hiragana": "としょかん",
+    "romaji": "toshokan",
+    "definition": "library",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "博物館",
+    "hiragana": "はくぶつかん",
+    "romaji": "hakubutsukan",
+    "definition": "museum",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "美術館",
+    "hiragana": "びじゅつかん",
+    "romaji": "bijutsukan",
+    "definition": "art museum",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "動物園",
+    "hiragana": "どうぶつえん",
+    "romaji": "dōbu~tsuen",
+    "definition": "zoo",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "広場",
+    "hiragana": "ひろば",
+    "romaji": "hiroba",
+    "definition": "plaza",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "城",
+    "hiragana": "しろ",
+    "romaji": "shiro",
+    "definition": "castle",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "庭",
+    "hiragana": "にわ",
+    "romaji": "niwa",
+    "definition": "garden / yard",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "駅",
+    "hiragana": "えき",
+    "romaji": "eki",
+    "definition": "station",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "入り口",
+    "hiragana": "いりぐち",
+    "romaji": "iriguchi",
+    "definition": "entrance",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "玄関",
+    "hiragana": "げんかん",
+    "romaji": "genkan",
+    "definition": "entranceway",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "廊下",
+    "hiragana": "ろうか",
+    "romaji": "rooka",
+    "definition": "hallway",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "食堂",
+    "hiragana": "しょくどう",
+    "romaji": "shokudo",
+    "definition": "cafeteria",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "銀行",
+    "hiragana": "ぎんこう",
+    "romaji": "ginkou",
+    "definition": "bank",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "郵便局",
+    "hiragana": "ゆうびんきょく",
+    "romaji": "yuubinkyoku",
+    "definition": "post office",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "田舎",
+    "hiragana": "いなか",
+    "romaji": "inaka",
+    "definition": "countryside",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "台所",
+    "hiragana": "だいどころ",
+    "romaji": "daidokoro",
+    "definition": "kitchen",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "寝室",
+    "hiragana": "しんしつ",
+    "romaji": "shinshitsu",
+    "definition": "bedroom",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "池",
+    "hiragana": "いけ",
+    "romaji": "ike",
+    "definition": "pond",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "屋台",
+    "hiragana": "やたい",
+    "romaji": "yatai",
+    "definition": "food stall",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "橋",
+    "hiragana": "はし",
+    "romaji": "hashi",
+    "definition": "bridge",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "島",
+    "hiragana": "しま",
+    "romaji": "shima",
+    "definition": "island",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "湖",
+    "hiragana": "みずうみ",
+    "romaji": "mizuumi",
+    "definition": "lake",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "村",
+    "hiragana": "むら",
+    "romaji": "mura",
+    "definition": "village",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "森",
+    "hiragana": "もり",
+    "romaji": "mori",
+    "definition": "forest",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "街",
+    "hiragana": "まち",
+    "romaji": "machi",
+    "definition": "town / city",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "郊外",
+    "hiragana": "こうがい",
+    "romaji": "koogai",
+    "definition": "suburb",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "映画館",
+    "hiragana": "えいがかん",
+    "romaji": "eigakan",
+    "definition": "movie theater",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "遊園地",
+    "hiragana": "ゆうえんち",
+    "romaji": "yuenchi",
+    "definition": "amusement park",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "商店",
+    "hiragana": "しょうてん",
+    "romaji": "shouten",
+    "definition": "final stop",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "薬",
+    "hiragana": "くすり",
+    "romaji": "kusuri",
+    "definition": "medicine",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "電話番号",
+    "hiragana": "でんわばんごう",
+    "romaji": "denwabango",
+    "definition": "phone number",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "窓",
+    "hiragana": "まど",
+    "romaji": "mado",
+    "definition": "window",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "ビデオ",
+    "hiragana": "ビデオ",
+    "romaji": "bideo",
+    "definition": "video",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "辞書",
+    "hiragana": "じしょ",
+    "romaji": "jisho",
+    "definition": "dictionary",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "カバン",
+    "hiragana": "カバン",
+    "romaji": "kaban",
+    "definition": "bag",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "机",
+    "hiragana": "つくえ",
+    "romaji": "tsukue",
+    "definition": "desk",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "椅子",
+    "hiragana": "いす",
+    "romaji": "isu",
+    "definition": "chair",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "小説",
+    "hiragana": "しょうせつ",
+    "romaji": "shousetsu",
+    "definition": "novel",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "手紙",
+    "hiragana": "てがみ",
+    "romaji": "tegami",
+    "definition": "letter",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "飛行機",
+    "hiragana": "ひこうき",
+    "romaji": "hikooki",
+    "definition": "airplane",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "カミソリ",
+    "hiragana": "カミソリ",
+    "romaji": "kamisori",
+    "definition": "razor",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "はさみ",
+    "hiragana": "はさみ",
+    "romaji": "hasami",
+    "definition": "scissors",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "えんぴつ",
+    "hiragana": "えんぴつ",
+    "romaji": "enpitsu",
+    "definition": "pencil",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "消しゴム",
+    "hiragana": "けしゴム",
+    "romaji": "keshigomu",
+    "definition": "eraser",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "腕時計",
+    "hiragana": "うでどけい",
+    "romaji": "udedokei",
+    "definition": "wristwatch",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "カメラ",
+    "hiragana": "カメラ",
+    "romaji": "kamera",
+    "definition": "camera",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "時計",
+    "hiragana": "とけい",
+    "romaji": "tokei",
+    "definition": "clock",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "荷物",
+    "hiragana": "にもつ",
+    "romaji": "nimotsu",
+    "definition": "luggage",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "指輪",
+    "hiragana": "ゆびわ",
+    "romaji": "yubiwa",
+    "definition": "ring",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "眼鏡",
+    "hiragana": "めがね",
+    "romaji": "megane",
+    "definition": "glasses",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "教科書",
+    "hiragana": "きょうかしょ",
+    "romaji": "kyookasho",
+    "definition": "textbook",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "文房具",
+    "hiragana": "ぶんぼうぐ",
+    "romaji": "bunbougu",
+    "definition": "stationery",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "仕事",
+    "hiragana": "しごと",
+    "romaji": "shigoto",
+    "definition": "work",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "学校",
+    "hiragana": "がっこう",
+    "romaji": "gakkou",
+    "definition": "school",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "授業",
+    "hiragana": "じゅぎょう",
+    "romaji": "jugyoo",
+    "definition": "lesson / class",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "宿題",
+    "hiragana": "しゅくだい",
+    "romaji": "shukudai",
+    "definition": "homework",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "試験",
+    "hiragana": "しけん",
+    "romaji": "shiken",
+    "definition": "exam",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "質問",
+    "hiragana": "しつもん",
+    "romaji": "shitsumon",
+    "definition": "question",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "締め切り",
+    "hiragana": "しめきり",
+    "romaji": "shimekiri",
+    "definition": "deadline",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "専攻",
+    "hiragana": "せんこう",
+    "romaji": "senko",
+    "definition": "major",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "成績",
+    "hiragana": "せいせき",
+    "romaji": "seiseki",
+    "definition": "grade / result",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "サークル",
+    "hiragana": "サークル",
+    "romaji": "saakuru",
+    "definition": "club",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "アルバイト",
+    "hiragana": "アルバイト",
+    "romaji": "arubaito",
+    "definition": "part time job",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "卒業",
+    "hiragana": "そつぎょう",
+    "romaji": "sotsugyo",
+    "definition": "graduation",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "研究",
+    "hiragana": "けんきゅう",
+    "romaji": "kenkyuu",
+    "definition": "research",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "練習",
+    "hiragana": "れんしゅう",
+    "romaji": "renshuu",
+    "definition": "practice",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "鹿",
+    "hiragana": "しか",
+    "romaji": "shika",
+    "definition": "deer",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "牛",
+    "hiragana": "うし",
+    "romaji": "ushi",
+    "definition": "cow",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "鳩",
+    "hiragana": "はと",
+    "romaji": "hato",
+    "definition": "pigeon",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "馬",
+    "hiragana": "うま",
+    "romaji": "uma",
+    "definition": "horse",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "キツネ",
+    "hiragana": "キツネ",
+    "romaji": "kitsune",
+    "definition": "fox",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "猿",
+    "hiragana": "さる",
+    "romaji": "saru",
+    "definition": "monkey",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "うさぎ",
+    "hiragana": "うさぎ",
+    "romaji": "usagi",
+    "definition": "rabbit",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "ヤギ",
+    "hiragana": "ヤギ",
+    "romaji": "yagi",
+    "definition": "goat",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "アヒル",
+    "hiragana": "アヒル",
+    "romaji": "ahiru",
+    "definition": "duck",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "ゴキブリ",
+    "hiragana": "ゴキブリ",
+    "romaji": "gokiburi",
+    "definition": "cockroach",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "天気",
+    "hiragana": "てんき",
+    "romaji": "tenki",
+    "definition": "weather",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "雨",
+    "hiragana": "あめ",
+    "romaji": "ame",
+    "definition": "rain",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "晴れ",
+    "hiragana": "はれ",
+    "romaji": "hare",
+    "definition": "sunny weather",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "曇り",
+    "hiragana": "くもり",
+    "romaji": "kumori",
+    "definition": "cloudy",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "嵐",
+    "hiragana": "あらし",
+    "romaji": "arashi",
+    "definition": "storm",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "風",
+    "hiragana": "かぜ",
+    "romaji": "kaze",
+    "definition": "wind",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "雪",
+    "hiragana": "ゆき",
+    "romaji": "yuki",
+    "definition": "snow",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "夏",
+    "hiragana": "なつ",
+    "romaji": "natsu",
+    "definition": "summer",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "秋",
+    "hiragana": "あき",
+    "romaji": "aki",
+    "definition": "autumn / fall",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "冬",
+    "hiragana": "ふゆ",
+    "romaji": "fuyu",
+    "definition": "winter",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "春",
+    "hiragana": "はる",
+    "romaji": "haru",
+    "definition": "spring",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "季節",
+    "hiragana": "きせつ",
+    "romaji": "kisetsu",
+    "definition": "season",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "趣味",
+    "hiragana": "しゅみ",
+    "romaji": "shumi",
+    "definition": "hobby",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "休日",
+    "hiragana": "きゅうじつ",
+    "romaji": "kyuujitsu",
+    "definition": "holiday",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "色",
+    "hiragana": "いろ",
+    "romaji": "iro",
+    "definition": "color",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "歴史",
+    "hiragana": "れきし",
+    "romaji": "rekishi",
+    "definition": "history",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "文化",
+    "hiragana": "ぶんか",
+    "romaji": "bunka",
+    "definition": "culture",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "面接",
+    "hiragana": "めんせつ",
+    "romaji": "mensetsu",
+    "definition": "interview",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "準備",
+    "hiragana": "じゅんび",
+    "romaji": "junbi",
+    "definition": "preparation",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "健康",
+    "hiragana": "けんこう",
+    "romaji": "kenkou",
+    "definition": "health",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "運動",
+    "hiragana": "うんどう",
+    "romaji": "undou",
+    "definition": "exercise",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "事故",
+    "hiragana": "じこ",
+    "romaji": "jiko",
+    "definition": "accident",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "風邪",
+    "hiragana": "かぜ",
+    "romaji": "kaze",
+    "definition": "common cold",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "熱",
+    "hiragana": "ねつ",
+    "romaji": "netsu",
+    "definition": "fever",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "喉",
+    "hiragana": "のど",
+    "romaji": "nodo",
+    "definition": "throat",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "お腹",
+    "hiragana": "おなか",
+    "romaji": "onaka",
+    "definition": "stomach",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "場所",
+    "hiragana": "ばしょ",
+    "romaji": "basho",
+    "definition": "place / spot",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "問題",
+    "hiragana": "もんだい",
+    "romaji": "mondai",
+    "definition": "problem",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "順番",
+    "hiragana": "じゅんばん",
+    "romaji": "junban",
+    "definition": "turn / order",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "予定",
+    "hiragana": "よてい",
+    "romaji": "yotei",
+    "definition": "plan / schedule",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "名前",
+    "hiragana": "なまえ",
+    "romaji": "namae",
+    "definition": "name",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "音楽",
+    "hiragana": "おんがく",
+    "romaji": "ongaku",
+    "definition": "music",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "空",
+    "hiragana": "そら",
+    "romaji": "sora",
+    "definition": "sky",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "雲",
+    "hiragana": "くも",
+    "romaji": "kumo",
+    "definition": "cloud",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "声",
+    "hiragana": "こえ",
+    "romaji": "koe",
+    "definition": "voice",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "意味",
+    "hiragana": "いみ",
+    "romaji": "imi",
+    "definition": "meaning",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "気分",
+    "hiragana": "きぶん",
+    "romaji": "kibun",
+    "definition": "mood / feeling",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "仕事",
+    "hiragana": "しごと",
+    "romaji": "shigoto",
+    "definition": "job / work",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "生活",
+    "hiragana": "せいかつ",
+    "romaji": "seikatsu",
+    "definition": "life",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "留学",
+    "hiragana": "りゅうがく",
+    "romaji": "ryuugaku",
+    "definition": "studying abroad",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "お弁当",
+    "hiragana": "おべんとう",
+    "romaji": "obento",
+    "definition": "lunch box",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "日本語",
+    "hiragana": "にほんご",
+    "romaji": "nihongo",
+    "definition": "Japanese language",
+    "part_of_speech": "noun"
+  },
+  {
+    "kanji": "英語",
+    "hiragana": "えいご",
+    "romaji": "eigo",
+    "definition": "English language",
+    "part_of_speech": "noun"
+  }
+]

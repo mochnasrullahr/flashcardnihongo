@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aplikasi Flashcard Bahasa Jepang</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Aplikasi Flashcard Bahasa Jepang</h1>
+  <div class="app-container">
+    <div class="controls">
+      <input
+        type="text"
+        class="search-input"
+        placeholder="Cari kata..."
+        aria-label="Cari kata"
+      />
+      <select class="filter-select" aria-label="Filter part of speech">
+        <option value="all">Semua</option>
+      </select>
+    </div>
+
+    <div class="progress-indicator" aria-live="polite" aria-atomic="true"></div>
+
+    <div class="flashcard-container">
+      <div class="flashcard" tabindex="0" role="button" aria-pressed="false">
+        <div class="side front">
+          <div class="kanji"></div>
+          <div class="hiragana"></div>
+          <div class="romaji"></div>
+          <div class="definition"></div>
+        </div>
+        <div class="side back">
+          <div class="kanji"></div>
+          <div class="hiragana"></div>
+          <div class="romaji"></div>
+          <div class="definition"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-toggle-container">
+      <div class="nav-buttons" role="group" aria-label="Navigasi flashcard">
+        <button class="prev-btn" aria-label="Kartu sebelumnya">‹ Prev</button>
+        <button class="flip-btn" aria-label="Balik kartu">Flip</button>
+        <button class="next-btn" aria-label="Kartu selanjutnya">Next ›</button>
+        <button class="shuffle-btn" aria-label="Acak kartu">Shuffle</button>
+      </div>
+
+      <div class="toggle-checkboxes" aria-label="Pilihan tampilan depan kartu">
+        <strong>Tampilan Depan</strong>
+        <label><input type="checkbox" class="toggle-info-front" data-key="kanji" checked /> Kanji</label>
+        <label><input type="checkbox" class="toggle-info-front" data-key="hiragana" checked /> Hiragana</label>
+        <label><input type="checkbox" class="toggle-info-front" data-key="romaji" checked /> Romaji</label>
+        <label><input type="checkbox" class="toggle-info-front" data-key="definition" checked /> Definisi</label>
+      </div>
+      <div class="toggle-checkboxes" aria-label="Pilihan tampilan belakang kartu">
+        <strong>Tampilan Belakang</strong>
+        <label><input type="checkbox" class="toggle-info-back" data-key="kanji" checked /> Kanji</label>
+        <label><input type="checkbox" class="toggle-info-back" data-key="hiragana" checked /> Hiragana</label>
+        <label><input type="checkbox" class="toggle-info-back" data-key="romaji" checked /> Romaji</label>
+        <label><input type="checkbox" class="toggle-info-back" data-key="definition" checked /> Definisi</label>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

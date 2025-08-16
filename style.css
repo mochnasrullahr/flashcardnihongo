@@ -1,0 +1,262 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f0f4f8;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #1e40af;
+  text-align: center;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 20px rgba(30, 64, 175, 0.15);
+  user-select: none;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.search-input {
+  flex-grow: 1;
+  padding: 8px 12px;
+  border: 2px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+  min-width: 150px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #1e40af;
+}
+
+.filter-select {
+  margin-left: 12px;
+  padding: 8px 12px;
+  border: 2px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 16px;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+  min-width: 120px;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: #1e40af;
+}
+
+.flashcard-container {
+  width: 100%;
+  height: 250px;
+  margin-top: 10px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flashcard {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  background: #3b82f6;
+  color: white;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  padding: 20px;
+  text-align: center;
+  user-select: none;
+}
+
+.kanji {
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 10px;
+  font-family: 'Yu Mincho', 'MS Mincho', serif;
+}
+
+.hiragana,
+.romaji,
+.definition {
+  margin: 3px 0;
+}
+
+.nav-toggle-container {
+  margin-top: 20px;
+}
+
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.nav-buttons button {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  user-select: none;
+  color: white;
+  transition: background-color 0.3s ease;
+  min-width: 80px;
+  flex: 1;
+  max-width: 120px;
+}
+
+.nav-buttons button:focus {
+  outline: 2px solid #000000aa;
+  outline-offset: 2px;
+}
+
+.prev-btn {
+  background-color: #1e40af;
+}
+.prev-btn:hover {
+  background-color: #2563eb;
+}
+
+.flip-btn {
+  background-color: #f97316;
+}
+.flip-btn:hover {
+  background-color: #fb923c;
+}
+
+.next-btn {
+  background-color: #1e40af;
+}
+.next-btn:hover {
+  background-color: #2563eb;
+}
+
+.shuffle-btn {
+  background-color: #16a34a;
+}
+.shuffle-btn:hover {
+  background-color: #4ade80;
+}
+
+.toggle-checkboxes {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.toggle-checkboxes label {
+  font-size: 14px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.toggle-checkboxes strong {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.flashcard-container {
+  width: 100%;
+  height: 250px;
+  margin-top: 10px;
+  perspective: 1000px; /* agar efek 3D terasa */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.flashcard {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  position: relative;
+  transform-style: preserve-3d; /* penting untuk efek 3D */
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); /* animasi smooth */
+}
+
+.flashcard.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard .side {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  backface-visibility: hidden; /* sembunyikan sisi tersembunyi */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.flashcard .front {
+  background: #3b82f6;
+  z-index: 2;
+}
+
+.flashcard .back {
+  background: #2563eb;
+  transform: rotateY(180deg);
+  z-index: 1;
+}
+
+.kanji {
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 10px;
+  font-family: 'Yu Mincho', 'MS Mincho', serif;
+}
+
+.hiragana,
+.romaji,
+.definition {
+  margin: 3px 0;
+}

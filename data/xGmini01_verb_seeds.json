@@ -1,0 +1,1199 @@
+[
+  {
+    "kanji": "会う",
+    "hiragana": "あう",
+    "romaji": "au",
+    "definition": "to meet",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "洗う",
+    "hiragana": "あらう",
+    "romaji": "arau",
+    "definition": "to wash",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "歩く",
+    "hiragana": "あるく",
+    "romaji": "aruku",
+    "definition": "to walk",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "払う",
+    "hiragana": "はらう",
+    "romaji": "harau",
+    "definition": "to pay",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "走る",
+    "hiragana": "はしる",
+    "romaji": "hashiru",
+    "definition": "to run",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "弾く",
+    "hiragana": "ひく",
+    "romaji": "hiku",
+    "definition": "to play (a musical instrument)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "引っ越す",
+    "hiragana": "ひっこす",
+    "romaji": "hikkosu",
+    "definition": "to move (residence)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "買う",
+    "hiragana": "かう",
+    "romaji": "kau",
+    "definition": "to buy",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "書く",
+    "hiragana": "かく",
+    "romaji": "kaku",
+    "definition": "to write",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "聞く",
+    "hiragana": "きく",
+    "romaji": "kiku",
+    "definition": "to ask / to listen",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "転ぶ",
+    "hiragana": "ころぶ",
+    "romaji": "korobu",
+    "definition": "to fall over",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "待つ",
+    "hiragana": "まつ",
+    "romaji": "matsu",
+    "definition": "to wait",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "回る",
+    "hiragana": "まわる",
+    "romaji": "mawaru",
+    "definition": "to turn / to go around",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "泣く",
+    "hiragana": "なく",
+    "romaji": "naku",
+    "definition": "to cry",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "並ぶ",
+    "hiragana": "ならぶ",
+    "romaji": "narabu",
+    "definition": "to line up",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "乗る",
+    "hiragana": "のる",
+    "romaji": "noru",
+    "definition": "to get on / to ride (a vehicle)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "押す",
+    "hiragana": "おす",
+    "romaji": "osu",
+    "definition": "to push",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "泳ぐ",
+    "hiragana": "およぐ",
+    "romaji": "oyogu",
+    "definition": "to swim",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "飛ぶ",
+    "hiragana": "とぶ",
+    "romaji": "tobu",
+    "definition": "to fly",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "吹く",
+    "hiragana": "ふく",
+    "romaji": "fuku",
+    "definition": "to blow",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "帰る",
+    "hiragana": "かえる",
+    "romaji": "kaeru",
+    "definition": "to return home",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "入る",
+    "hiragana": "はいる",
+    "romaji": "hairu",
+    "definition": "to enter",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "遊ぶ",
+    "hiragana": "あそぶ",
+    "romaji": "asobu",
+    "definition": "to play",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "出す",
+    "hiragana": "だす",
+    "romaji": "dasu",
+    "definition": "to take out",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "降る",
+    "hiragana": "ふる",
+    "romaji": "furu",
+    "definition": "to fall (rain/snow)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "履く",
+    "hiragana": "はく",
+    "romaji": "haku",
+    "definition": "to wear (shoes/trousers)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "話す",
+    "hiragana": "はなす",
+    "romaji": "hanasu",
+    "definition": "to speak",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "働く",
+    "hiragana": "はたらく",
+    "romaji": "hataraku",
+    "definition": "to work",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "光る",
+    "hiragana": "ひかる",
+    "romaji": "hikaru",
+    "definition": "to shine",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "引く",
+    "hiragana": "ひく",
+    "romaji": "hiku",
+    "definition": "to pull",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "行く",
+    "hiragana": "いく",
+    "romaji": "iku",
+    "definition": "to go",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "要る",
+    "hiragana": "いる",
+    "romaji": "iru",
+    "definition": "to need",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "急ぐ",
+    "hiragana": "いそぐ",
+    "romaji": "isogu",
+    "definition": "to hurry",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "言う",
+    "hiragana": "いう",
+    "romaji": "iu",
+    "definition": "to say",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "被る",
+    "hiragana": "かぶる",
+    "romaji": "kaburu",
+    "definition": "to wear (a hat)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "掛かる",
+    "hiragana": "かかる",
+    "romaji": "kakaru",
+    "definition": "to take (time/money)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "込む",
+    "hiragana": "こむ",
+    "romaji": "komu",
+    "definition": "to be crowded",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "曲がる",
+    "hiragana": "まがる",
+    "romaji": "magaru",
+    "definition": "to turn / to bend",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "持つ",
+    "hiragana": "もつ",
+    "romaji": "motsu",
+    "definition": "to hold / to have",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "戻る",
+    "hiragana": "もどる",
+    "romaji": "modoru",
+    "definition": "to return",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "もらう",
+    "hiragana": "もらう",
+    "romaji": "morau",
+    "definition": "to receive",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "鳴く",
+    "hiragana": "なく",
+    "romaji": "naku",
+    "definition": "to chirp / to cry (animal)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "治る",
+    "hiragana": "なおる",
+    "romaji": "naoru",
+    "definition": "to be cured / to get well",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "習う",
+    "hiragana": "ならう",
+    "romaji": "narau",
+    "definition": "to learn (from a teacher)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "なる",
+    "hiragana": "なる",
+    "romaji": "naru",
+    "definition": "to become",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "登る",
+    "hiragana": "のぼる",
+    "romaji": "noboru",
+    "definition": "to climb",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "脱ぐ",
+    "hiragana": "ぬぐ",
+    "romaji": "nugu",
+    "definition": "to take off (clothes)",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "怒る",
+    "hiragana": "おこる",
+    "romaji": "okoru",
+    "definition": "to get angry",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "送る",
+    "hiragana": "おくる",
+    "romaji": "okuru",
+    "definition": "to send",
+    "part_of_speech": "verb_godan"
+  },
+  {
+    "kanji": "洗う",
+    "hiragana": "あらう",
+    "romaji": "arau",
+    "definition": "to wash",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "遊ぶ",
+    "hiragana": "あそぶ",
+    "romaji": "asobu",
+    "definition": "to play / to hang out",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "出す",
+    "hiragana": "だす",
+    "romaji": "dasu",
+    "definition": "to take out",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "飛ぶ",
+    "hiragana": "とぶ",
+    "romaji": "tobu",
+    "definition": "to fly",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "吹く",
+    "hiragana": "ふく",
+    "romaji": "fuku",
+    "definition": "to blow",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "降る",
+    "hiragana": "ふる",
+    "romaji": "furu",
+    "definition": "to fall (rain/snow)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "働く",
+    "hiragana": "はたらく",
+    "romaji": "hataraku",
+    "definition": "to work",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "光る",
+    "hiragana": "ひかる",
+    "romaji": "hikaru",
+    "definition": "to shine",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "引く",
+    "hiragana": "ひく",
+    "romaji": "hiku",
+    "definition": "to play (instrument)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "引出す",
+    "hiragana": "ひきだす",
+    "romaji": "hikidasu",
+    "definition": "to withdraw (money)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "引っ越す",
+    "hiragana": "ひっこす",
+    "romaji": "hikkosu",
+    "definition": "to move (residence)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "急ぐ",
+    "hiragana": "いそぐ",
+    "romaji": "isogu",
+    "definition": "to hurry",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "被る",
+    "hiragana": "かぶる",
+    "romaji": "kaburu",
+    "definition": "to wear (on head)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "買う",
+    "hiragana": "かう",
+    "romaji": "kau",
+    "definition": "to buy",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "書く",
+    "hiragana": "かく",
+    "romaji": "kaku",
+    "definition": "to write",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "かかる",
+    "hiragana": "かかる",
+    "romaji": "kakaru",
+    "definition": "to take / to cost",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "答える",
+    "hiragana": "こたえる",
+    "romaji": "kotaeru",
+    "definition": "to answer",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "待つ",
+    "hiragana": "まつ",
+    "romaji": "matsu",
+    "definition": "to wait",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "曲がる",
+    "hiragana": "まがる",
+    "romaji": "magaru",
+    "definition": "to turn",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "回る",
+    "hiragana": "まわる",
+    "romaji": "mawaru",
+    "definition": "to go around",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "持つ",
+    "hiragana": "もつ",
+    "romaji": "motsu",
+    "definition": "to hold / to carry",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "戻る",
+    "hiragana": "もどる",
+    "romaji": "modoru",
+    "definition": "to return",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "泣く",
+    "hiragana": "なく",
+    "romaji": "naku",
+    "definition": "to cry",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "並ぶ",
+    "hiragana": "ならぶ",
+    "romaji": "narabu",
+    "definition": "to line up",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "塗る",
+    "hiragana": "ぬる",
+    "romaji": "nuru",
+    "definition": "to apply / to paint",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "怒る",
+    "hiragana": "おこる",
+    "romaji": "okoru",
+    "definition": "to get angry",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "送る",
+    "hiragana": "おくる",
+    "romaji": "okuru",
+    "definition": "to send",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "押す",
+    "hiragana": "おす",
+    "romaji": "osu",
+    "definition": "to press / to push",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "落とす",
+    "hiragana": "おとす",
+    "romaji": "otosu",
+    "definition": "to drop",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "泳ぐ",
+    "hiragana": "およぐ",
+    "romaji": "oyogu",
+    "definition": "to swim",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "探す",
+    "hiragana": "さがす",
+    "romaji": "sagasu",
+    "definition": "to look for",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "咲く",
+    "hiragana": "さく",
+    "romaji": "saku",
+    "definition": "to bloom",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "死ぬ",
+    "hiragana": "しぬ",
+    "romaji": "shinu",
+    "definition": "to die",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "座る",
+    "hiragana": "すわる",
+    "romaji": "suwaru",
+    "definition": "to sit",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "吸う",
+    "hiragana": "すう",
+    "romaji": "suu",
+    "definition": "to smoke / to inhale",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "立つ",
+    "hiragana": "たつ",
+    "romaji": "tatsu",
+    "definition": "to stand",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "取る",
+    "hiragana": "とる",
+    "romaji": "toru",
+    "definition": "to take (a photo)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "通る",
+    "hiragana": "とおる",
+    "romaji": "tooru",
+    "definition": "to pass by",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "使う",
+    "hiragana": "つかう",
+    "romaji": "tsukau",
+    "definition": "to use",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "着く",
+    "hiragana": "つく",
+    "romaji": "tsuku",
+    "definition": "to arrive",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "作る",
+    "hiragana": "つくる",
+    "romaji": "tsukuru",
+    "definition": "to make",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "打つ",
+    "hiragana": "うつ",
+    "romaji": "utsu",
+    "definition": "to hit",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "売る",
+    "hiragana": "うる",
+    "romaji": "uru",
+    "definition": "to sell",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "渡る",
+    "hiragana": "わたる",
+    "romaji": "wataru",
+    "definition": "to cross (a road)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "焼く",
+    "hiragana": "やく",
+    "romaji": "yaku",
+    "definition": "to grill / to bake",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "呼ぶ",
+    "hiragana": "よぶ",
+    "romaji": "yobu",
+    "definition": "to call / to invite",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "浴びる",
+    "hiragana": "あびる",
+    "romaji": "abiru",
+    "definition": "to take a shower",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "開ける",
+    "hiragana": "あける",
+    "romaji": "akeru",
+    "definition": "to open",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "上げる",
+    "hiragana": "あげる",
+    "romaji": "ageru",
+    "definition": "to give",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "出かける",
+    "hiragana": "でかける",
+    "romaji": "dekakeru",
+    "definition": "to go out",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "出る",
+    "hiragana": "でる",
+    "romaji": "deru",
+    "definition": "to leave / to come out",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "見る",
+    "hiragana": "みる",
+    "romaji": "miru",
+    "definition": "to see / to watch",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "教える",
+    "hiragana": "おしえる",
+    "romaji": "oshieru",
+    "definition": "to teach / to tell",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "起きる",
+    "hiragana": "おきる",
+    "romaji": "okiru",
+    "definition": "to wake up / to get up",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "降りる",
+    "hiragana": "おりる",
+    "romaji": "oriru",
+    "definition": "to get off (a vehicle)",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "寝る",
+    "hiragana": "ねる",
+    "romaji": "neru",
+    "definition": "to sleep",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "濡れる",
+    "hiragana": "ぬれる",
+    "romaji": "nureru",
+    "definition": "to get wet",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "食べる",
+    "hiragana": "たべる",
+    "romaji": "taberu",
+    "definition": "to eat",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "付ける",
+    "hiragana": "つける",
+    "romaji": "tsukeru",
+    "definition": "to turn on",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "選ぶ",
+    "hiragana": "えらぶ",
+    "romaji": "erabu",
+    "definition": "to choose",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "着替える",
+    "hiragana": "きがえる",
+    "romaji": "kigaeru",
+    "definition": "to change (clothes)",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "いる",
+    "hiragana": "いる",
+    "romaji": "iru",
+    "definition": "to be (for living things)",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "できる",
+    "hiragana": "できる",
+    "romaji": "dekiru",
+    "definition": "to be able to",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "入れる",
+    "hiragana": "いれる",
+    "romaji": "ireru",
+    "definition": "to put in",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "借りる",
+    "hiragana": "かりる",
+    "romaji": "kariru",
+    "definition": "to borrow",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "片付ける",
+    "hiragana": "かたづける",
+    "romaji": "katazukeru",
+    "definition": "to tidy up",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "消す",
+    "hiragana": "けす",
+    "romaji": "kesu",
+    "definition": "to turn off",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "答える",
+    "hiragana": "こたえる",
+    "romaji": "kotaeru",
+    "definition": "to answer",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "見せる",
+    "hiragana": "みせる",
+    "romaji": "miseru",
+    "definition": "to show",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "見つける",
+    "hiragana": "みつける",
+    "romaji": "mitsukeru",
+    "definition": "to find",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "撫でる",
+    "hiragana": "なでる",
+    "romaji": "naderu",
+    "definition": "to pet / to stroke",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "亡くなる",
+    "hiragana": "なくなる",
+    "romaji": "nakunaru",
+    "definition": "to pass away",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "似る",
+    "hiragana": "にる",
+    "romaji": "niru",
+    "definition": "to resemble",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "塗る",
+    "hiragana": "ぬる",
+    "romaji": "nuru",
+    "definition": "to paint / to apply",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "覚える",
+    "hiragana": "おぼえる",
+    "romaji": "oboeru",
+    "definition": "to remember / to memorize",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "終える",
+    "hiragana": "おえる",
+    "romaji": "oeru",
+    "definition": "to finish",
+    "part_of_speech": "verb_ichidan"
+  },
+  {
+    "kanji": "浴びる",
+    "hiragana": "あびる",
+    "romaji": "abiru",
+    "definition": "to take a shower",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "上げる",
+    "hiragana": "あげる",
+    "romaji": "ageru",
+    "definition": "to give",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "開ける",
+    "hiragana": "あける",
+    "romaji": "akeru",
+    "definition": "to open",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "出かける",
+    "hiragana": "でかける",
+    "romaji": "dekakeru",
+    "definition": "to go out",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "出る",
+    "hiragana": "でる",
+    "romaji": "deru",
+    "definition": "to leave",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "選ぶ",
+    "hiragana": "えらぶ",
+    "romaji": "erabu",
+    "definition": "to choose",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "始める",
+    "hiragana": "はじめる",
+    "romaji": "hajimeru",
+    "definition": "to begin",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "履く",
+    "hiragana": "はく",
+    "romaji": "haku",
+    "definition": "to put on (shoes, pants)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "入れる",
+    "hiragana": "いれる",
+    "romaji": "ireru",
+    "definition": "to put in / to insert",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "着替える",
+    "hiragana": "きがえる",
+    "romaji": "kigaeru",
+    "definition": "to change clothes",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "消す",
+    "hiragana": "けす",
+    "romaji": "kesu",
+    "definition": "to turn off",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "着る",
+    "hiragana": "きる",
+    "romaji": "kiru",
+    "definition": "to wear (on upper body)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "見る",
+    "hiragana": "みる",
+    "romaji": "miru",
+    "definition": "to see / to watch",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "見せる",
+    "hiragana": "みせる",
+    "romaji": "miseru",
+    "definition": "to show",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "見つける",
+    "hiragana": "みつける",
+    "romaji": "mitsukeru",
+    "definition": "to find",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "もらう",
+    "hiragana": "もらう",
+    "romaji": "morau",
+    "definition": "to get / to receive",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "寝る",
+    "hiragana": "ねる",
+    "romaji": "neru",
+    "definition": "to sleep",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "降りる",
+    "hiragana": "おりる",
+    "romaji": "oriru",
+    "definition": "to get off",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "教える",
+    "hiragana": "おしえる",
+    "romaji": "oshieru",
+    "definition": "to teach / to tell",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "終える",
+    "hiragana": "おえる",
+    "romaji": "oeru",
+    "definition": "to finish",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "受ける",
+    "hiragana": "うける",
+    "romaji": "ukeru",
+    "definition": "to take (a test)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "忘れる",
+    "hiragana": "わすれる",
+    "romaji": "wasureru",
+    "definition": "to forget",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "止める",
+    "hiragana": "やめる",
+    "romaji": "yameru",
+    "definition": "to quit",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "来る",
+    "hiragana": "くる",
+    "romaji": "kuru",
+    "definition": "to come",
+    "part_of_speech": "verb_irregular"
+  },
+  {
+    "kanji": "する",
+    "hiragana": "する",
+    "romaji": "suru",
+    "definition": "to do",
+    "part_of_speech": "verb_irregular"
+  },
+  {
+    "kanji": "挨拶する",
+    "hiragana": "あいさつする",
+    "romaji": "aisatsu suru",
+    "definition": "to greet",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "開店する",
+    "hiragana": "かいてんする",
+    "romaji": "kaiten suru",
+    "definition": "to open (a store)",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "電話する",
+    "hiragana": "でんわする",
+    "romaji": "denwa suru",
+    "definition": "to call / to phone",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "翻訳する",
+    "hiragana": "ほんやくする",
+    "romaji": "honyaku suru",
+    "definition": "to translate",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "準備する",
+    "hiragana": "じゅんびする",
+    "romaji": "junbi suru",
+    "definition": "to prepare",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "買い物する",
+    "hiragana": "かいものする",
+    "romaji": "kaimono suru",
+    "definition": "to shop",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "喧嘩する",
+    "hiragana": "けんかする",
+    "romaji": "kenka suru",
+    "definition": "to quarrel / to fight",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "筋トレをする",
+    "hiragana": "きんトレをする",
+    "romaji": "kintore o suru",
+    "definition": "to do muscle training",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "寝坊する",
+    "hiragana": "ねぼうする",
+    "romaji": "nebou suru",
+    "definition": "to oversleep",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "料理する",
+    "hiragana": "りょうりする",
+    "romaji": "ryōri suru",
+    "definition": "to cook",
+    "part_of_speech": "verb_suru"
+  },
+  {
+    "kanji": "電話する",
+    "hiragana": "でんわする",
+    "romaji": "denwa suru",
+    "definition": "to make a phone call",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "翻訳する",
+    "hiragana": "ほんやくする",
+    "romaji": "honyaku suru",
+    "definition": "to translate",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "片付ける",
+    "hiragana": "かたづける",
+    "romaji": "katazukeru",
+    "definition": "to tidy up / to clean",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "けんかする",
+    "hiragana": "けんかする",
+    "romaji": "kenka suru",
+    "definition": "to fight",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "筋トレをする",
+    "hiragana": "きんトレをする",
+    "romaji": "kintore o suru",
+    "definition": "to lift weights",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "料理する",
+    "hiragana": "りょうりする",
+    "romaji": "ryōri suru",
+    "definition": "to cook",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "散歩する",
+    "hiragana": "さんぽする",
+    "romaji": "sanpo suru",
+    "definition": "to take a walk",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "調べる",
+    "hiragana": "しらべる",
+    "romaji": "shiraberu",
+    "definition": "to look up (a word)",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "紹介する",
+    "hiragana": "しょうかいする",
+    "romaji": "shōkai suru",
+    "definition": "to introduce",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "運転する",
+    "hiragana": "うんてんする",
+    "romaji": "unten suru",
+    "definition": "to drive",
+    "part_of_speech": "verb"
+  },
+  {
+    "kanji": "予約する",
+    "hiragana": "よやくする",
+    "romaji": "yoyaku suru",
+    "definition": "to make a reservation",
+    "part_of_speech": "verb"
+  }
+]

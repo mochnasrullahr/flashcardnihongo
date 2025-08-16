@@ -1,0 +1,72 @@
+[
+  {
+    "kanji": "～たい",
+    "hiragana": "～たい",
+    "romaji": "~tai",
+    "definition": "want to (desire form for verbs)",
+    "part_of_speech": "auxiliary"
+  },
+  {
+    "kanji": "～て",
+    "hiragana": "～て",
+    "romaji": "~te",
+    "definition": "te-form (for joining verbs, requests, etc.)",
+    "part_of_speech": "auxiliary"
+  },
+  {
+    "kanji": "～た",
+    "hiragana": "～た",
+    "romaji": "~ta",
+    "definition": "ta-form (past tense for verbs)",
+    "part_of_speech": "auxiliary"
+  },
+  {
+    "kanji": "～ない",
+    "hiragana": "～ない",
+    "romaji": "~nai",
+    "definition": "nai-form (negative form for verbs)",
+    "part_of_speech": "auxiliary"
+  },
+  {
+    "kanji": "～ましょう",
+    "hiragana": "～ましょう",
+    "romaji": "~mashou",
+    "definition": "let's... (volitional form)",
+    "part_of_speech": "auxiliary"
+  },
+  {
+    "kanji": "～です",
+    "hiragana": "～です",
+    "romaji": "~desu",
+    "definition": "is / am / are (polite copula)",
+    "part_of_speech": "auxiliary"
+  },
+  {
+    "kanji": "～ます",
+    "hiragana": "～ます",
+    "romaji": "~masu",
+    "definition": "polite form (for present/future verbs)",
+    "part_of_speech": "auxiliary"
+  },
+  {
+    "kanji": "～ません",
+    "hiragana": "～ません",
+    "romaji": "~masen",
+    "definition": "polite negative form (for verbs)",
+    "part_of_speech": "auxiliary"
+  },
+  {
+    "kanji": "～ました",
+    "hiragana": "～ました",
+    "romaji": "~mashita",
+    "definition": "polite past tense form (for verbs)",
+    "part_of_speech": "auxiliary"
+  },
+  {
+    "kanji": "～ませんでした",
+    "hiragana": "～ませんでした",
+    "romaji": "~masen deshita",
+    "definition": "polite past negative form (for verbs)",
+    "part_of_speech": "auxiliary"
+  }
+]

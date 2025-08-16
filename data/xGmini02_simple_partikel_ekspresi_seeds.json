@@ -1,0 +1,408 @@
+[
+  {
+    "kanji": "は",
+    "hiragana": "は",
+    "romaji": "wa",
+    "definition": "topic particle",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "が",
+    "hiragana": "が",
+    "romaji": "ga",
+    "definition": "subject particle",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "の",
+    "hiragana": "の",
+    "romaji": "no",
+    "definition": "possessive particle ('of' / 's')",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "を",
+    "hiragana": "を",
+    "romaji": "o",
+    "definition": "direct object particle",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "と",
+    "hiragana": "と",
+    "romaji": "to",
+    "definition": "particle 'and' / 'with'",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "も",
+    "hiragana": "も",
+    "romaji": "mo",
+    "definition": "particle 'also'",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "に",
+    "hiragana": "に",
+    "romaji": "ni",
+    "definition": "particle 'to' / 'at' (time and place)",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "へ",
+    "hiragana": "へ",
+    "romaji": "e",
+    "definition": "particle 'to' (direction)",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "で",
+    "hiragana": "で",
+    "romaji": "de",
+    "definition": "particle 'at' (location of action) / 'by' (means)",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "から",
+    "hiragana": "から",
+    "romaji": "kara",
+    "definition": "particle 'from' / 'since'",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "まで",
+    "hiragana": "まで",
+    "romaji": "made",
+    "definition": "particle 'until'",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "か",
+    "hiragana": "か",
+    "romaji": "ka",
+    "definition": "question mark particle",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "より",
+    "hiragana": "より",
+    "romaji": "yori",
+    "definition": "comparative particle 'than'",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "と",
+    "hiragana": "と",
+    "romaji": "to",
+    "definition": "and / with",
+    "part_of_speech": "particle"
+  },
+  {
+    "kanji": "何",
+    "hiragana": "なに / なん",
+    "romaji": "nani / nan",
+    "definition": "what",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "いつ",
+    "hiragana": "いつ",
+    "romaji": "itsu",
+    "definition": "when",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "どこ",
+    "hiragana": "どこ",
+    "romaji": "doko",
+    "definition": "where",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "だれ",
+    "hiragana": "だれ",
+    "romaji": "dare",
+    "definition": "who",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "なぜ",
+    "hiragana": "なぜ",
+    "romaji": "naze",
+    "definition": "why",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "どうして",
+    "hiragana": "どうして",
+    "romaji": "doushite",
+    "definition": "why",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "どの",
+    "hiragana": "どの",
+    "romaji": "dono",
+    "definition": "which (of 3+ items)",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "どれ",
+    "hiragana": "どれ",
+    "romaji": "dore",
+    "definition": "which one (of 3+ items)",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "どんな",
+    "hiragana": "どんな",
+    "romaji": "donna",
+    "definition": "what kind of",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "どう",
+    "hiragana": "どう",
+    "romaji": "dou",
+    "definition": "how",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "いくら",
+    "hiragana": "いくら",
+    "romaji": "ikura",
+    "definition": "how much (price)",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "いくつ",
+    "hiragana": "いくつ",
+    "romaji": "ikutsu",
+    "definition": "how many",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "どのぐらい",
+    "hiragana": "どのぐらい",
+    "romaji": "dore gurai",
+    "definition": "how long / how often",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "どちら",
+    "hiragana": "どちら",
+    "romaji": "dochira",
+    "definition": "which one (polite)",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "どっち",
+    "hiragana": "どっち",
+    "romaji": "dotchi",
+    "definition": "which one (casual)",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "何名様",
+    "hiragana": "なんめいさま",
+    "romaji": "nanmei sama",
+    "definition": "how many people (polite)",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "いくら",
+    "hiragana": "いくら",
+    "romaji": "ikura",
+    "definition": "how much (price)",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "いくつ",
+    "hiragana": "いくつ",
+    "romaji": "ikutsu",
+    "definition": "how many / how old",
+    "part_of_speech": "question"
+  },
+  {
+    "kanji": "はい",
+    "hiragana": "はい",
+    "romaji": "hai",
+    "definition": "yes",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "いいえ",
+    "hiragana": "いいえ",
+    "romaji": "iie",
+    "definition": "no",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "おはよう",
+    "hiragana": "おはよう",
+    "romaji": "ohayou",
+    "definition": "good morning",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "こんにちは",
+    "hiragana": "こんにちは",
+    "romaji": "konnichiwa",
+    "definition": "good day / hello",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "こんばんは",
+    "hiragana": "こんばんは",
+    "romaji": "konbanwa",
+    "definition": "good evening",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "さようなら",
+    "hiragana": "さようなら",
+    "romaji": "sayounara",
+    "definition": "goodbye",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "ありがとう",
+    "hiragana": "ありがとう",
+    "romaji": "arigatou",
+    "definition": "thank you",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "すみません",
+    "hiragana": "すみません",
+    "romaji": "sumimasen",
+    "definition": "excuse me / I'm sorry",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "ごめんなさい",
+    "hiragana": "ごめんなさい",
+    "romaji": "gomennasai",
+    "definition": "I'm very sorry",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "お元気ですか",
+    "hiragana": "おげんきですか",
+    "romaji": "ogenki desu ka",
+    "definition": "how are you",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "はい、元気です",
+    "hiragana": "はい、げんきです",
+    "romaji": "hai, genki desu",
+    "definition": "yes, I'm fine",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "どこに住んでいますか",
+    "hiragana": "どこにすんでいますか",
+    "romaji": "doko ni sundeimasu ka",
+    "definition": "where do you live",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "何歳ですか",
+    "hiragana": "なんさいですか",
+    "romaji": "nan sai desu ka",
+    "definition": "how old are you",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "出身はどこですか",
+    "hiragana": "しゅっしんはどこですか",
+    "romaji": "shusshin wa doko desu ka",
+    "definition": "where are you from",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "～はどんな所ですか",
+    "hiragana": "～はどんなところですか",
+    "romaji": "~ wa donna tokoro desu ka",
+    "definition": "what kind of place is ~",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "お疲れ様です",
+    "hiragana": "おつかれさまです",
+    "romaji": "otsukaresama desu",
+    "definition": "good work (greeting in a workplace)",
+    "part_of_speech": "expression"
+  },
+  {
+    "kanji": "ただいま",
+    "hiragana": "ただいま",
+    "romaji": "tadaima",
+    "definition": "I'm back / I'm home",
+    "part_of_speech": "phrase"
+  },
+  {
+    "kanji": "おかえりなさい",
+    "hiragana": "おかえりなさい",
+    "romaji": "okaerinasai",
+    "definition": "Welcome back",
+    "part_of_speech": "phrase"
+  },
+  {
+    "kanji": "いってきます",
+    "hiragana": "いってきます",
+    "romaji": "ittekimasu",
+    "definition": "I'm leaving / I'm off",
+    "part_of_speech": "phrase"
+  },
+  {
+    "kanji": "いってらっしゃい",
+    "hiragana": "いってらっしゃい",
+    "romaji": "itterasshai",
+    "definition": "Take care / Go and come back",
+    "part_of_speech": "phrase"
+  },
+  {
+    "kanji": "ごちそうさまでした",
+    "hiragana": "ごちそうさまでした",
+    "romaji": "gochisousama deshita",
+    "definition": "Thank you for the meal (after eating)",
+    "part_of_speech": "phrase"
+  },
+  {
+    "kanji": "はじめまして",
+    "hiragana": "はじめまして",
+    "romaji": "hajimemashite",
+    "definition": "Nice to meet you (first time)",
+    "part_of_speech": "phrase"
+  },
+  {
+    "kanji": "おめでとう",
+    "hiragana": "おめでとう",
+    "romaji": "omedetou",
+    "definition": "Congratulations",
+    "part_of_speech": "phrase"
+  },
+  {
+    "kanji": "お疲れ様",
+    "hiragana": "おつかれさま",
+    "romaji": "otsukaresama",
+    "definition": "Thank you for your hard work",
+    "part_of_speech": "phrase"
+  },
+  {
+    "kanji": "どうも",
+    "hiragana": "どうも",
+    "romaji": "doumo",
+    "definition": "thanks / hello (informal)",
+    "part_of_speech": "phrase"
+  },
+  {
+    "kanji": "ごめん",
+    "hiragana": "ごめん",
+    "romaji": "gomen",
+    "definition": "sorry (informal)",
+    "part_of_speech": "phrase"
+  }
+]
